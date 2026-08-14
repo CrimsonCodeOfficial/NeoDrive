@@ -1,0 +1,407 @@
+:root {
+    --cyan-principal: #00c8ff;
+    --fond-sombre: #11161d;
+    --texte-sombre: #121820;
+    --fond-cyan-clair: #f0f9ff;
+    --carte-fond: #ffffff;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--texte-sombre);
+    background-color: #ffffff;
+    font-size: clamp(0.88rem, 0.82rem + 0.25vw, 1rem);
+    line-height: 1.6;
+}
+
+.texte-cyan {
+    color: var(--cyan-principal) !important;
+}
+
+.fond-cyan-clair {
+    background-color: var(--fond-cyan-clair);
+}
+
+.sur-titre-section {
+    font-size: clamp(0.75rem, 0.7rem + 0.2vw, 0.85rem);
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--cyan-principal);
+    margin-bottom: 0.6rem;
+}
+
+.titre-hero {
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1.08;
+    letter-spacing: -0.5px;
+    font-size: clamp(2rem, 1.3rem + 2.8vw, 3.5rem);
+}
+
+.titre-section {
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1.15;
+    letter-spacing: -0.3px;
+    font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.4rem);
+}
+
+/* Boutons */
+.bouton-cyan {
+    background-color: var(--cyan-principal);
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 0.65rem 1.6rem;
+    font-size: 0.95rem;
+    border: none;
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.bouton-cyan:hover {
+    background-color: #00b4e6;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 200, 255, 0.3);
+}
+
+.bouton-sombre {
+    background-color: var(--fond-sombre);
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 0.75rem 1.8rem;
+    font-size: 0.95rem;
+    border: none;
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.bouton-sombre:hover {
+    background-color: #1e2630;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(17, 22, 29, 0.25);
+}
+
+/* Navigation */
+
+/* Fixe le conteneur du logo à la hauteur du texte original */
+.conteneur-logo {
+    height: 32px; /* Ajustez la hauteur souhaitée (ex: entre 28px et 36px) */
+    display: flex;
+    align-items: center;
+}
+
+/* Force le SVG à respecter la hauteur du conteneur sans déborder */
+.conteneur-logo svg {
+    height: 100%;
+    width: auto;
+    max-height: 100%;
+    display: block;
+}
+.marquage-marque {
+    font-weight: 900;
+    font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem);
+    color: var(--fond-sombre);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.navigation-principale .nav-link {
+    font-weight: 700;
+    color: var(--fond-sombre);
+    font-size: 0.9rem;
+    margin: 0 0.5rem;
+}
+
+.navigation-principale .nav-link.active {
+    color: var(--cyan-principal);
+}
+
+/* Layout Hero Responsive */
+.section-hero {
+    min-height: calc(100vh - 85px);
+    display: flex;
+    align-items: center;
+}
+
+.conteneur-hero-aligne {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.conteneur-image-hero {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+    min-height: 480px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.conteneur-image-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.badge-hero {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: #ffffff;
+    padding: 12px 22px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Cartes Prestations avec liens externes */
+.carte-prestation {
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid #eef2f5;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    height: 100%;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+}
+
+.carte-prestation:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0, 200, 255, 0.18);
+    border-color: var(--cyan-principal);
+    color: inherit;
+}
+
+.carte-prestation .conteneur-img {
+    height: 240px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.carte-prestation img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.carte-prestation:hover img {
+    transform: scale(1.05);
+}
+
+.corps-carte-prestation {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.carte-prestation .badge-numero {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--cyan-principal);
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+}
+
+.carte-prestation h4 {
+    font-weight: 800;
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.carte-prestation p {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+/* Formulaire Redesign Pro */
+.boite-formulaire-evo {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: clamp(1.5rem, 1rem + 1.5vw, 2.5rem);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eef2f7;
+}
+
+.champ-formulaire-icone {
+    position: relative;
+}
+
+.champ-formulaire-icone i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9aa4af;
+    font-size: 1.1rem;
+    transition: color 0.2s ease;
+}
+
+.champ-formulaire-icone .form-control,
+.champ-formulaire-icone .form-select {
+    padding-left: 45px;
+    border-radius: 12px;
+    border: 1.5px solid #e2e8f0;
+    background-color: #f8fafc;
+    height: 50px;
+    font-size: 0.92rem;
+    transition: all 0.2s ease;
+}
+
+.champ-formulaire-icone textarea.form-control {
+    height: auto;
+    padding-top: 12px;
+}
+
+.champ-formulaire-icone textarea + i {
+    top: 22px;
+    transform: none;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #ffffff;
+    border-color: var(--cyan-principal);
+    box-shadow: 0 0 0 4px rgba(0, 200, 255, 0.12);
+}
+
+.champ-formulaire-icone:focus-within i {
+    color: var(--cyan-principal);
+}
+
+/* Experte */
+.puces-experte {
+    background-color: var(--fond-cyan-clair);
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+}
+
+.puces-experte li {
+    list-style: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.puces-experte li:last-child {
+    margin-bottom: 0;
+}
+
+.puces-experte i {
+    color: var(--cyan-principal);
+    font-size: 1.2rem;
+}
+
+/* FAQ */
+.accordeon-faq .accordion-item {
+    background-color: #ffffff;
+    border-radius: 12px !important;
+    margin-bottom: 0.85rem;
+    border: 1px solid #edf2f7;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.accordeon-faq .accordion-button {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--texte-sombre);
+    padding: 1.1rem 1.4rem;
+    box-shadow: none !important;
+}
+
+.accordeon-faq .accordion-button:not(.collapsed) {
+    color: var(--cyan-principal);
+    background-color: #ffffff;
+}
+
+.accordeon-faq .accordion-button::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%2300c8ff'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.accordeon-faq .accordion-body {
+    font-size: 0.92rem;
+    color: #55606e;
+    padding: 0 1.4rem 1.2rem;
+}
+
+footer {
+    background-color: var(--fond-sombre);
+    color: #fff;
+    padding: 3rem 0;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+}
+
+/* Conteneur Carré Parfait (Ratio 1:1) pour pages Prestations */
+.conteneur-img-prestation {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 480px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.conteneur-img-prestation img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Section Informations & Ateliers */
+.carte-atelier-detail {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 2rem;
+    border: 1px solid #e2e8f0;
+    height: 100%;
+}
+
+.carte-atelier-detail h4 {
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+}

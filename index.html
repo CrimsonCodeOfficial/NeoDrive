@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NÉO DRIVE - Garage Automobile Moderne</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icônes Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Police Google Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg bg-white py-3 navigation-principale sticky-top shadow-sm">
+        <div class="container">
+            <a class="marquage-marque" href="index.html">
+                <div class="conteneur-logo">
+                   <img src="logo.svg" alt="Logo Néo Drive" class="logo-neo-drive" width="200" height="200">
+                  
+                    </svg>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav mx-auto my-2 my-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="carrosserie.html">Carrosserie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="moteur.html">Moteur</a></li>
+                    <li class="nav-item"><a class="nav-link" href="diagnostic.html">Diagnostic</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pneumatiques.html">Pneumatiques</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#rendez-vous">Contact</a></li>
+                </ul>
+                <a href="index.html#rendez-vous" class="btn bouton-cyan mt-2 mt-lg-0">Prendre Rendez-vous</a>
+            </div>
+        </div>
+    </nav>
+    
+
+    <!-- Section Titre -->
+    <section class="section-hero py-5">
+        <div class="container py-lg-4">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-6">
+                    <div class="conteneur-hero-aligne">
+                        <div class="sur-titre-section">GARAGE URBAIN HAUTE PRÉCISION</div>
+                        <h1 class="titre-hero mb-3 mb-lg-4">
+                            L'EXCELLENCE MÉCANIQUE À VOTRE SERVICE.
+                        </h1>
+                        <p class="text-secondary fs-5 mb-4 style-paragraphe-hero">
+                            Carrosserie, diagnostic embarqué, entretien moteur et pneumatiques : nous assurons la
+                            longévité de votre véhicule grâce à des équipements de dernière génération.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 align-items-center">
+                            <a href="#prestations" class="btn bouton-cyan">Nos Prestations</a>
+                            <a href="#rendez-vous" class="btn bouton-sombre">Prendre RDV</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="conteneur-image-hero">
+                        <img src="p1.jpg" alt="Atelier Néo Drive">
+                        <div class="badge-hero">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-shield-check texte-cyan fs-3"></i>
+                                <div>
+                                    <div class="fw-bold small">Garantie Constructeur</div>
+                                    <div class="text-muted extra-small">Preservée à 100%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Prestations -->
+    <section id="prestations" class="py-5 fond-cyan-clair">
+        <div class="container py-3">
+            <div class="text-center mb-5">
+                <div class="sur-titre-section">NOS EXPERTISES</div>
+                <h2 class="titre-section">DES SERVICES SUR MESURE.</h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Carte 1 : Carrosserie -->
+                <div class="col-md-6 col-lg-3">
+                    <a href="carrosserie.html" class="carte-prestation">
+                        <div class="conteneur-img">
+                            <img src="p2.jpg" alt="Carrosserie">
+                        </div>
+                        <div class="corps-carte-prestation">
+                            <span class="badge-numero">01 / CARROSSERIE</span>
+                            <h4>Carrosserie & Peinture</h4>
+                            <p>Débosselage, peinture haute précision et rénovation esthétique complète.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Carte 2 : Moteur -->
+                <div class="col-md-6 col-lg-3">
+                    <a href="moteur.html" class="carte-prestation">
+                        <div class="conteneur-img">
+                            <img src="p3.jpg" alt="Moteur">
+                        </div>
+                        <div class="corps-carte-prestation">
+                            <span class="badge-numero">02 / MOTEUR</span>
+                            <h4>Moteur & Entretien</h4>
+                            <p>Vidange, révision, distribution et mécanique générale toutes marques.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Carte 3 : Diagnostic -->
+                <div class="col-md-6 col-lg-3">
+                    <a href="diagnostic.html" class="carte-prestation">
+                        <div class="conteneur-img">
+                            <img src="p4.jpg" alt="Diagnostic">
+                        </div>
+                        <div class="corps-carte-prestation">
+                            <span class="badge-numero">03 / DIAGNOSTIC</span>
+                            <h4>Diagnostic Électronique</h4>
+                            <p>Analyse des calculateurs, recherche de pannes complexes et réinitialisation.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Carte 4 : Pneumatiques -->
+                <div class="col-md-6 col-lg-3">
+                    <a href="pneumatiques.html" class="carte-prestation">
+                        <div class="conteneur-img">
+                            <img src="p5.jpg" alt="Pneumatiques">
+                        </div>
+                        <div class="corps-carte-prestation">
+                            <span class="badge-numero">04 / PNEUMATIQUES</span>
+                            <h4>Pneumatiques & Freins</h4>
+                            <p>Montage, équilibrage, géométrie 3D et vente de pneus toutes saisons.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Section Prise de Rendez-vous / Formulaire -->
+<section id="rendez-vous" class="py-5">
+    <div class="container py-3">
+        <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-lg-5">
+                <div class="sur-titre-section">RÉSERVATION FACILE</div>
+                <h2 class="titre-section mb-4">PRENDRE RENDEZ-VOUS EN QUELQUES CLICS.</h2>
+                <p class="text-secondary mb-4">
+                    Sélectionnez la prestation souhaitée et indiquez vos disponibilités. Notre équipe confirme votre
+                    rendez-vous sous 24h.
+                </p>
+                <ul class="puces-experte p-0 m-0">
+                    <li><i class="bi bi-check-circle-fill"></i> Devis gratuit et sans engagement</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Véhicule de courtoisie disponible</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Techniciens certifiés constructeurs</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="boite-formulaire-evo">
+                    <!-- Zone de message de confirmation/erreur -->
+                    <div id="message-reponse" class="alert d-none mb-4" role="alert"></div>
+
+                    <form id="formulaire-rdv" action="/reservation" method="POST">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Nom</label>
+                                <div class="champ-formulaire-icone">
+                                    <i class="bi bi-person"></i>
+                                    <input type="text" name="nom" class="form-control" placeholder="Dupont" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Prénom</label>
+                                <div class="champ-formulaire-icone">
+                                    <i class="bi bi-person"></i>
+                                    <input type="text" name="prenom" class="form-control" placeholder="Jean" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Adresse mail</label>
+                                <div class="champ-formulaire-icone">
+                                    <i class="bi bi-envelope"></i>
+                                    <input type="email" name="email" class="form-control" placeholder="jean.dupont@email.com" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Téléphone</label>
+                                <div class="champ-formulaire-icone">
+                                    <i class="bi bi-telephone"></i>
+                                    <input type="tel" name="telephone" class="form-control" placeholder="06 12 34 56 78" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Prestation souhaitée</label>
+                                <div class="champ-formulaire-icone">
+                                    <i class="bi bi-gear"></i>
+                                    <select class="form-select" name="prestation" required>
+                                        <option value="" selected disabled>Choisir un service...</option>
+                                        <option value="carrosserie">Carrosserie & Peinture</option>
+                                        <option value="moteur">Moteur & Entretien</option>
+                                        <option value="diagnostic">Diagnostic Électronique</option>
+                                        <option value="pneumatiques">Pneumatiques & Train</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Date souhaitée</label>
+                                <div class="champ-formulaire-icone">
+                                    <i class="bi bi-calendar3"></i>
+                                    <input type="date" name="date" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small fw-bold">Détails / Immatriculation (Optionnel)</label>
+                                <div class="champ-formulaire-icone">
+                                    <i class="bi bi-chat-left-text"></i>
+                                    <textarea class="form-control" name="details" rows="3" placeholder="Ex: AB-123-CD, voyant moteur allumé..."></textarea>
+                                </div>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" id="btn-soumettre" class="btn bouton-cyan w-100 py-3 fs-6">
+                                    <i class="bi bi-send-fill me-2"></i> Envoyer ma demande
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Script pour intercepter l'envoi sans recharger la page -->
+<script>
+    const form = document.getElementById('formulaire-rdv');
+    const messageDiv = document.getElementById('message-reponse');
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault(); // Empêche le rechargement de la page
+
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());
+
+        try {
+            const response = await fetch('/reservation', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(data)
+            });
+
+            if (response.ok) {
+                const result = await response.text();
+                messageDiv.className = 'alert alert-success';
+                messageDiv.textContent = result || 'Votre réservation a bien été envoyée !';
+                messageDiv.classList.remove('d-none');
+                form.reset(); // Réinitialise le formulaire
+            } else {
+                throw new Error('Erreur lors de l\'envoi');
+            }
+        } catch (error) {
+            messageDiv.className = 'alert alert-danger';
+            messageDiv.textContent = 'Une erreur est survenue lors de l\'envoi du formulaire. Veuillez réessayer.';
+            messageDiv.classList.remove('d-none');
+        }
+    });
+</script>
+
+    <!-- FAQ Section -->
+    <section class="py-5 fond-cyan-clair">
+        <div class="container py-3">
+            <div class="text-center mb-5">
+                <div class="sur-titre-section">QUESTIONS FRÉQUENTES</div>
+                <h2 class="titre-section">FAQ</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion accordeon-faq" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq1">
+                                    La garantie constructeur est-elle préservée lors d'un entretien chez Néo Drive ?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Oui, tout à fait. Conformément à la réglementation européenne, nous respectons
+                                    scrupuleusement le carnet d'entretien constructeur, ce qui préserve l'intégralité de
+                                    votre garantie d'origine.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq2">
+                                    Proposez-vous des véhicules de remplacement ?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Oui, nous mettons à votre disposition des véhicules de courtoisie récents sur
+                                    réservation lors de votre prise de rendez-vous pour toute intervention supérieure à
+                                    2 heures.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq3">
+                                    Combien de temps prend un diagnostic électronique ?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Un diagnostic complet dure en moyenne entre 45 minutes et 1 heure. Un rapport clair
+                                    détaillé vous est remis directement à l'issue de l'analyse.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center text-md-start">
+            <div class="row gy-4 align-items-center">
+                <div class="col-md-4">
+                       <a class="marquage-marque" href="index.html">
+                <div class="conteneur-logo">
+                   <img src="logo2.svg" alt="Logo Néo Drive" class="logo-neo-drive" width="200" height="200">
+                  
+                    </svg>
+                </div>
+            </a>
+                    <p class="text-secondary small mb-0">Garage urbain. Geste précis. Route libre.</p>
+                </div>
+                <div class="col-md-8 text-md-end text-secondary small">
+                    <p class="mb-0">Paris 18ème • Nancy • Service client 24h/24</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
