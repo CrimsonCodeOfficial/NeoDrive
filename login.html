@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion Espace Admin - NeoDrive Garage</title>
+    <!-- Bootstrap 5 CSS & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #0d6efd;
+            --primary-hover: #0b5ed7;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: radial-gradient(circle at top left, #1e293b, #0f172a);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 1rem;
+        }
+
+        /* Taille réduite à 340px */
+        .login-card {
+            background: #ffffff;
+            border-radius: 14px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+            width: 100%;
+            max-width: 340px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* En-tête compact */
+        .login-header {
+            background: linear-gradient(135deg, #0d6efd 0%, #0a4baf 100%);
+            padding: 1.5rem 1rem 1.25rem 1rem;
+            text-align: center;
+        }
+
+        /* Logo agrandi */
+        .logo-neo-drive {
+            max-width: 210px;
+            height: auto;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+        }
+
+        .login-header p {
+            font-size: 0.75rem;
+            letter-spacing: 0.5px;
+            font-weight: 500;
+            opacity: 0.9;
+        }
+
+        /* Formulaire resserré */
+        .card-body {
+            padding: 1.25rem 1.25rem !important;
+        }
+
+        .form-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #64748b;
+            margin-bottom: 0.3rem;
+        }
+
+        .input-group-text {
+            border-right: none;
+            border-color: #cbd5e1;
+            color: #64748b;
+            font-size: 0.85rem;
+            padding: 0.5rem 0.65rem;
+        }
+
+        .form-control {
+            border-left: none;
+            border-color: #cbd5e1;
+            padding: 0.5rem 0.75rem;
+            font-size: 0.85rem;
+        }
+
+        .input-group .btn-outline-secondary {
+            border-color: #cbd5e1;
+            border-left: none;
+            color: #64748b;
+            padding: 0.5rem 0.65rem;
+            font-size: 0.85rem;
+        }
+
+        .form-control:focus {
+            box-shadow: none;
+            border-color: #cbd5e1;
+        }
+
+        .input-group:focus-within .input-group-text,
+        .input-group:focus-within .form-control,
+        .input-group:focus-within .btn-outline-secondary {
+            border-color: var(--primary-blue);
+        }
+
+        .btn-login {
+            padding: 0.6rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border-radius: 8px;
+            background: var(--primary-blue);
+            border: none;
+            box-shadow: 0 3px 8px rgba(13, 110, 253, 0.25);
+            transition: all 0.2s ease;
+        }
+
+        .btn-login:hover {
+            background: var(--primary-hover);
+        }
+
+        .card-footer {
+            background: #f8fafc;
+            border-top: 1px solid #f1f5f9;
+            padding: 0.65rem 1rem !important;
+        }
+
+        .card-footer a {
+            font-size: 0.75rem;
+        }
+
+        .card-footer a:hover {
+            color: var(--primary-blue) !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-card">
+        <!-- En-tête -->
+        <div class="login-header">
+            <img src="logo2.svg" alt="Logo Néo Drive" class="logo-neo-drive mb-1">
+            <p class="text-white mb-0">Espace d'administration</p>
+        </div>
+
+        <!-- Corps du formulaire -->
+        <div class="card-body">
+
+            <!-- Message d'erreur -->
+            <div id="alert-erreur" class="alert alert-danger d-none align-items-center mb-3 py-1 px-2 text-start" style="font-size: 0.75rem;" role="alert">
+                <i class="bi bi-exclamation-triangle-fill me-1"></i>
+                <span id="erreur-texte">Identifiants incorrects.</span>
+            </div>
+
+            <form id="form-login">
+                <!-- Champ Email -->
+                <div class="mb-2">
+                    <label for="email" class="form-label fw-bold">Email</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light"><i class="bi bi-envelope"></i></span>
+                        <input type="email" id="email" class="form-control" placeholder="admin@neodrive.fr" required autocomplete="username">
+                    </div>
+                </div>
+
+                <!-- Champ Mot de Passe -->
+                <div class="mb-3">
+                    <label for="password" class="form-label fw-bold">Mot de passe</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light"><i class="bi bi-lock"></i></span>
+                        <input type="password" id="password" class="form-control" placeholder="••••••••" required autocomplete="current-password">
+                        <button class="btn btn-outline-secondary bg-light" type="button" id="toggle-password">
+                            <i class="bi bi-eye" id="toggle-icon"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Bouton Se Connecter -->
+                <button type="submit" id="btn-submit" class="btn btn-primary w-100 btn-login d-flex justify-content-center align-items-center">
+                    <span id="btn-text">Se connecter</span>
+                    <span id="btn-spinner" class="spinner-border spinner-border-sm ms-2 d-none" role="status" aria-hidden="true"></span>
+                </button>
+            </form>
+        </div>
+
+        <!-- Pied de carte -->
+        <div class="card-footer text-center border-0">
+            <a href="/" class="text-decoration-none text-muted fw-medium">
+                <i class="bi bi-arrow-left me-1"></i> Retour au site
+            </a>
+        </div>
+    </div>
+
+    <!-- Script JS -->
+    <script>
+        const togglePassword = document.getElementById('toggle-password');
+        const passwordInput = document.getElementById('password');
+        const toggleIcon = document.getElementById('toggle-icon');
+
+        togglePassword.addEventListener('click', () => {
+            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+            passwordInput.setAttribute('type', type);
+            toggleIcon.classList.toggle('bi-eye');
+            toggleIcon.classList.toggle('bi-eye-slash');
+        });
+
+        const formLogin = document.getElementById('form-login');
+        const alertErreur = document.getElementById('alert-erreur');
+        const erreurTexte = document.getElementById('erreur-texte');
+        const btnSubmit = document.getElementById('btn-submit');
+        const btnText = document.getElementById('btn-text');
+        const btnSpinner = document.getElementById('btn-spinner');
+
+        formLogin.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            alertErreur.classList.add('d-none');
+            alertErreur.classList.remove('d-flex');
+            btnSubmit.disabled = true;
+            btnText.textContent = "Connexion...";
+            btnSpinner.classList.remove('d-none');
+
+            const email = document.getElementById('email').value.trim();
+            const mot_de_passe = document.getElementById('password').value;
+
+            try {
+                const response = await fetch('/api/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, mot_de_passe })
+                });
+
+                if (response.ok) {
+                    window.location.href = '/admin';
+                } else {
+                    const msg = await response.text();
+                    erreurTexte.textContent = msg || 'Identifiants incorrects.';
+                    alertErreur.classList.remove('d-none');
+                    alertErreur.classList.add('d-flex');
+                }
+            } catch (error) {
+                console.error('Erreur connexion:', error);
+                erreurTexte.textContent = 'Impossible de contacter le serveur.';
+                alertErreur.classList.remove('d-none');
+                alertErreur.classList.add('d-flex');
+            } finally {
+                btnSubmit.disabled = false;
+                btnText.textContent = "Se connecter";
+                btnSpinner.classList.add('d-none');
+            }
+        });
+    </script>
+</body>
+
+</html>

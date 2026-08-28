@@ -8,9 +8,13 @@
     "start": "node server.js"
   },
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
+    "dotenv": "^16.6.1",
     "express": "^4.19.2",
-    "mysql2": "^3.9.7"
+    "express-session": "^1.19.0",
+    "googleapis": "^176.0.0",
+    "mysql2": "^3.9.7",
+    "nodemailer": "^9.0.5"
   }
 }
